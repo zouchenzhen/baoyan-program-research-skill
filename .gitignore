@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local run outputs
+outputs/
+tmp/
+*.log
+
+# Sensitive real application materials
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+*.xls
+*.png
+*.jpg
+*.jpeg
+
+# Keep synthetic examples tracked explicitly.
+!examples/*.csv
+!examples/*.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

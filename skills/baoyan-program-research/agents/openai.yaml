@@ -1,0 +1,8 @@
+interface:
+  display_name: "Baoyan Program Research"
+  short_description: "Official-source 推免/保研 program research"
+  brand_color: "#2563EB"
+  default_prompt: "Use $baoyan-program-research to build a privacy-safe CSV of suitable 推免/保研 summer camp and pre-admission programs for my major."
+
+policy:
+  allow_implicit_invocation: true
